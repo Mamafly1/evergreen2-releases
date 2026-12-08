@@ -20,4 +20,4 @@ Sans caméra : télécharge [`evergreen2.cia`](evergreen2.cia) (bouton « Downlo
 
 Lien direct (celui du QR code) : `https://raw.githubusercontent.com/Mamafly1/evergreen2-releases/main/evergreen2.cia`
 
-Version actuelle : **2.2** (08/12 : 12 espèces d'insectes (Collection à onglets), décors de chasse animés, pont de bois, plot de Tanguy, casino en ligne réparé)
+Version actuelle : **2.3** (08/12 : roulette et totem croco en ligne, vestiaire refait avec les visages, tenue d'astronaute et skins d'O algo / McCarty / Ewen, quêtes en %, Valouzz, 6 caméras au chemin du maire, roulette du filet ralentie, insectes sur les murs de Boisvert)
