@@ -20,4 +20,4 @@ Sans caméra : télécharge [`evergreen2.cia`](evergreen2.cia) (bouton « Downlo
 
 Lien direct (celui du QR code) : `https://raw.githubusercontent.com/Mamafly1/evergreen2-releases/main/evergreen2.cia`
 
-Version actuelle : **2.1** (08/12 : Services, insectes façon Yo-kai Watch, menu Quêtes à onglets, ballon, casino en ligne contre les autres joueurs)
+Version actuelle : **2.2** (08/12 : 12 espèces d'insectes (Collection à onglets), décors de chasse animés, pont de bois, plot de Tanguy, casino en ligne réparé)
