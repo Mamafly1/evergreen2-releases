@@ -19,5 +19,3 @@ Le RPG entre potes, suite d'Evergreen, pour **2DS / 3DS** (console hackée, avec
 Sans caméra : télécharge [`evergreen2.cia`](evergreen2.cia) (bouton « Download raw file »), mets-le sur la carte SD, et installe-le avec FBI (SD → le fichier → Install CIA). Pour le Homebrew Launcher, il y a aussi [`evergreen2.3dsx`](evergreen2.3dsx) (à mettre dans `sd:/3ds/`).
 
 Lien direct (celui du QR code) : `https://raw.githubusercontent.com/Mamafly1/evergreen2-releases/main/evergreen2.cia`
-
-Version actuelle : **2.4** (10/12 : la file de la cafèt' (on bouscule les élèves, ils râlent), roulette du filet refaite, nouveaux prix des insectes (dorés jusqu'à 900 P), menu dev caché derrière SELECT + Y + Bas)
